@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub Discovery Daily - Best New Repos Every Morning</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        .container {
+            max-width: 700px;
+            background: white;
+            border-radius: 20px;
+            padding: 50px;
+            box-shadow: 0 20px 80px rgba(0,0,0,0.2);
+        }
+        h1 {
+            font-size: 3rem;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 15px;
+            line-height: 1.1;
+        }
+        .tagline {
+            font-size: 1.3rem;
+            color: #666;
+            margin-bottom: 30px;
+        }
+        .benefits {
+            background: #f7f9fc;
+            border-radius: 12px;
+            padding: 25px;
+            margin: 30px 0;
+        }
+        .benefit {
+            display: flex;
+            align-items: start;
+            margin-bottom: 15px;
+        }
+        .benefit:last-child { margin-bottom: 0; }
+        .emoji {
+            font-size: 1.5rem;
+            margin-right: 12px;
+        }
+        .form-section {
+            margin: 30px 0;
+        }
+        .email-input {
+            width: 100%;
+            padding: 15px 20px;
+            font-size: 1.1rem;
+            border: 2px solid #e0e0e0;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            transition: border-color 0.2s;
+        }
+        .email-input:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+        .submit-btn {
+            width: 100%;
+            padding: 15px 20px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            color: white;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: transform 0.2s;
+        }
+        .submit-btn:hover {
+            transform: translateY(-2px);
+        }
+        .sample-section {
+            margin: 30px 0;
+            padding-top: 30px;
+            border-top: 1px solid #e0e0e0;
+        }
+        .sample-title {
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 15px;
+        }
+        .sample-digest {
+            background: #f7f9fc;
+            border-radius: 10px;
+            padding: 20px;
+            font-size: 0.95rem;
+            color: #555;
+            line-height: 1.6;
+        }
+        .sample-digest strong {
+            color: #667eea;
+        }
+        .social-proof {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin: 25px 0;
+            font-size: 0.9rem;
+            color: #888;
+        }
+        .stat {
+            text-align: center;
+        }
+        .stat-value {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #667eea;
+        }
+        .footer {
+            margin-top: 30px;
+            text-align: center;
+            font-size: 0.85rem;
+            color: #888;
+        }
+        .footer a {
+            color: #667eea;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 GitHub Discovery Daily</h1>
+        <p class="tagline">Get the best new GitHub repos in your inbox every morning.</p>
+
+        <div class="benefits">
+            <div class="benefit">
+                <span class="emoji">⏱️</span>
+                <div><strong>Save time:</strong> No more hunting for quality projects. We find them for you.</div>
+            </div>
+            <div class="benefit">
+                <span class="emoji">🎯</span>
+                <div><strong>Quality score:</strong> Every repo scored 0-100 by stars, activity, and community health.</div>
+            </div>
+            <div class="benefit">
+                <span class="emoji">💡</span>
+                <div><strong>Stay ahead:</strong> Discover trending tools before they go mainstream.</div>
+            </div>
+            <div class="benefit">
+                <span class="emoji">📝</span>
+                <div><strong>Human summaries:</strong> AI-generated summaries tell you what each repo actually does.</div>
+            </div>
+        </div>
+
+        <div class="form-section">
+            <form id="signup-form">
+                <input
+                    type="email"
+                    class="email-input"
+                    placeholder="your@email.com"
+                    required
+                    id="email-input"
+                >
+                <button type="submit" class="submit-btn">
+                    Subscribe Free →
+                </button>
+            </form>
+            <p style="text-align: center; margin-top: 10px; font-size: 0.9rem; color: #888;">
+                No spam. Unsubscribe anytime. Daily emails at 9 AM GMT.
+            </p>
+        </div>
+
+        <div class="social-proof">
+            <div class="stat">
+                <div class="stat-value">50+</div>
+                <div>Repos scanned daily</div>
+            </div>
+            <div class="stat">
+                <div class="stat-value">5-10</div>
+                <div>Best repos delivered</div>
+            </div>
+            <div class="stat">
+                <div class="stat-value">0-100</div>
+                <div>Quality scoring</div>
+            </div>
+        </div>
+
+        <div class="sample-section">
+            <div class="sample-title">Yesterday's Top Pick 🏆</div>
+            <div class="sample-digest">
+                <strong>xtekky/gpt4free</strong> (Score: 100/100)<br>
+                The official gpt4free repository | various collection of powerful language models | opus 4.6 gpt 5.3 kimi 2.5 deepseek v3.2 gemini 3<br>
+                <br>
+                65,726 stars | Python | <a href="https://github.com/xtekky/gpt4free">View →</a>
+            </div>
+        </div>
+
+        <div class="footer">
+            Powered by <a href="#">GitHub Discovery Engine</a> | Built for developers who hate FOMO
+        </div>
+    </div>
+
+    <script>
+        // Form submission (placeholder - integrate with your email service)
+        document.getElementById('signup-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const email = document.getElementById('email-input').value;
+
+            // TODO: Integrate with email service (ConvertKit, Mailchimp, etc.)
+            // For now, show success message
+            alert('Thanks for subscribing! Check your inbox to confirm.');
+            
+            // Log for manual collection (development only)
+            console.log('New subscriber:', email);
+        });
+
+        // Track page view (optional - add analytics)
+        console.log('Page viewed at:', new Date().toISOString());
+    </script>
+</body>
+</html>
